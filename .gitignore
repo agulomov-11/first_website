@@ -1,0 +1,5 @@
+# Pictures uploaded through "Create post" (personal files)
+/uploads/
+
+# Blog posts saved by the site (created again with sample posts on first run)
+/data/
